@@ -110,3 +110,6 @@ Abrir as citações mostrou problemas que a leitura da resposta sozinha esconder
 - **Uma pergunta sem resposta nas fontes** é um bom teste para saber se o notebook inventa.
 - **Transcrição automática é fonte frágil para números.** Vale conferir no vídeo ou no dado original.
 - **Auditoria automática cobre só parte da acessibilidade cognitiva.** O resto depende de pessoas.
+
+
+Este estudo alimenta a ferramenta [Acessibilidade Digital PcD](https://github.com/SMLeSilva/acessibilidade-digital-pcd), auditoria automática de acessibilidade web e base do meu TCC.
